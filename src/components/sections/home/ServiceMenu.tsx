@@ -1,4 +1,5 @@
 import { motion, useInView } from "framer-motion";
+import { ArrowUpRight } from "lucide-react";
 import { useRef } from "react";
 
 const services = [
@@ -212,7 +213,7 @@ export default function ServiceMenu() {
                   className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white transition-all duration-300 hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-black"
                 >
                   <span className="text-lg transition-transform duration-300 group-hover:rotate-45">
-                    ↗
+                    <ArrowUpRight />
                   </span>
                 </a>
               </div>
