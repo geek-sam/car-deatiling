@@ -120,7 +120,7 @@ export default function ServiceMenu() {
           aria-hidden="true"
           className="h-full w-full object-cover"
         >
-          <source src="/videos/service-menu-bg.mp4" type="video/mp4" />
+          <source src="/videos/banner.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-black/65" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/75" />
