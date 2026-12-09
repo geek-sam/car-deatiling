@@ -1,11 +1,12 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
+// make the price pound sign
 const packages = [
   {
     number: "01",
     name: "RINSE",
-    price: "$39",
+    price: "£39",
     priceNote: "from, per visit",
     description:
       "A careful hand wash for cars that just need their shine back.",
@@ -21,7 +22,7 @@ const packages = [
   {
     number: "02",
     name: "RESTORE",
-    price: "$149",
+    price: "£149",
     priceNote: "from, per visit",
     description:
       "Our most booked package. Clean inside and out, sealed for months.",
@@ -37,7 +38,7 @@ const packages = [
   {
     number: "03",
     name: "SHOWROOM",
-    price: "$590",
+    price: "£590",
     priceNote: "from, full day",
     description:
       "Paint correction and ceramic armor for a finish that looks new.",
@@ -154,7 +155,7 @@ export default function PricingSection() {
               {/* Card Header */}
               <div className="flex min-h-[34px] items-center justify-between gap-2">
                 <span
-                  className={`font-mono text-[12px] font-bold tracking-[0.15em] ${
+                  className={`font-mono text-xs font-bold tracking-[0.15em] ${
                     pkg.featured
                       ? "text-[var(--color-primary)]"
                       : "text-[var(--color-primary)]"

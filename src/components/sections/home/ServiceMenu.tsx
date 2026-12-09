@@ -10,6 +10,7 @@ const services = [
       "A careful two-bucket hand wash that removes dirt while protecting your paintwork.",
     duration: "45 MIN",
     category: "EXTERIOR",
+    banner: "/images/wash.avif",
   },
   {
     number: "02",
@@ -18,6 +19,7 @@ const services = [
       "A complete cabin refresh with deep cleaning, steam treatment and surface conditioning.",
     duration: "2 HOURS",
     category: "INTERIOR",
+    banner: "/images/interior.avif",
   },
   {
     number: "03",
@@ -26,6 +28,7 @@ const services = [
       "Remove bonded contaminants and restore a smooth, clean surface ready for protection.",
     duration: "1 HOUR",
     category: "DECONTAMINATION",
+    banner: "/images/clay.avif",
   },
   {
     number: "04",
@@ -34,6 +37,7 @@ const services = [
       "Reduce swirl marks, light scratches and paint imperfections for a refined finish.",
     duration: "1 DAY",
     category: "RESTORATION",
+    banner: "/images/paint.avif",
   },
   {
     number: "05",
@@ -42,6 +46,7 @@ const services = [
       "Long-lasting paint protection with enhanced gloss and exceptional water repellency.",
     duration: "1–2 DAYS",
     category: "PROTECTION",
+    banner: "/images/ceramic.avif",
   },
   {
     number: "06",
@@ -50,6 +55,7 @@ const services = [
       "Deep cleaning of wheel faces, barrels and calipers to remove stubborn brake dust.",
     duration: "1.5 HOURS",
     category: "EXTERIOR",
+    banner: "/images/wheels.avif",
   },
   {
     number: "07",
@@ -58,6 +64,7 @@ const services = [
       "Restore clarity to cloudy headlights and improve the appearance of your vehicle.",
     duration: "1 HOUR",
     category: "RESTORATION",
+    banner: "/images/headlight.avif",
   },
   {
     number: "08",
@@ -66,6 +73,7 @@ const services = [
       "Careful degreasing and detailing to leave your engine bay clean and refreshed.",
     duration: "1 HOUR",
     category: "DETAILING",
+    banner: "/images/engine.avif",
   },
 ];
 
@@ -167,7 +175,7 @@ export default function ServiceMenu() {
           variants={containerVariants}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
-          className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"
+          className="grid grid-cols-1 gap-4 sm:grid-cols-2 "
         >
           {services.map((service) => (
             <motion.article
@@ -177,49 +185,61 @@ export default function ServiceMenu() {
                 y: -7,
                 transition: { duration: 0.3 },
               }}
-              className="group relative flex min-h-[265px] flex-col overflow-hidden rounded-[22px] border border-white/[0.13] bg-white/[0.055] p-6 shadow-[0_12px_35px_rgba(0,0,0,0.12)] backdrop-blur-xl transition-colors duration-500 hover:border-[var(--color-primary)]/60 hover:bg-white/[0.09] md:p-7"
+              className="group relative flex min-h-[265px] flex-col overflow-hidden rounded-[22px] border border-white/[0.13] bg-white/[0.055] shadow-[0_12px_35px_rgba(0,0,0,0.12)] backdrop-blur-xl transition-colors duration-500 hover:border-[var(--color-primary)]/60 hover:bg-white/[0.09]"
             >
-              {/* Top Row */}
-              <div className="flex items-center justify-between">
-                <span className="font-mono text-[11px] font-bold tracking-[0.16em] text-[var(--color-primary)]">
-                  {service.number}
-                </span>
+              <div className="grid grid-cols-1 md:grid-cols-2">
+                {/* Left Side */}
+                <div className="p-6 md:p-7">
+                  {/* Top Row */}
+                  <div className="flex items-center justify-between">
+                    <span className="font-mono text-sm font-bold tracking-[0.16em] text-[var(--color-primary)]">
+                      {service.number}
+                    </span>
 
-                <span className="rounded-full border border-white/15 px-3 py-1 text-[8px] font-bold uppercase tracking-[0.12em] text-white/55">
-                  {service.category}
-                </span>
-              </div>
+                    <span className="rounded-full border border-white/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-white/55">
+                      {service.category}
+                    </span>
+                  </div>
 
-              {/* Main Content */}
-              <div className="mt-auto pt-12">
-                <h3 className="font-display text-[25px] font-bold uppercase leading-[0.98] tracking-[-0.025em] text-white md:text-[27px]">
-                  {service.title}
-                </h3>
+                  {/* Main Content */}
+                  <div className="mt-auto pt-12">
+                    <h3 className="font-display text-[25px] font-bold uppercase leading-[0.98] tracking-[-0.025em] text-white md:text-[27px]">
+                      {service.title}
+                    </h3>
 
-                <p className="mt-4 min-h-[75px] text-[13px] leading-[1.8] text-white/60">
-                  {service.description}
-                </p>
-              </div>
+                    <p className="mt-4 min-h-[75px] text-[16px] leading-[1.8] text-white/60">
+                      {service.description}
+                    </p>
+                  </div>
 
-              {/* Bottom Row */}
-              <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
-                <span className="font-mono text-[9px] font-bold tracking-[0.14em] text-white/45">
-                  {service.duration}
-                </span>
+                  {/* Bottom Row */}
+                  <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
+                    <span className="font-mono text-[12px] font-bold tracking-[0.14em] text-white/45">
+                      {service.duration}
+                    </span>
 
-                <a
-                  href="#contact"
-                  aria-label={`Book ${service.title}`}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white transition-all duration-300 hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-black"
-                >
-                  <span className="text-lg transition-transform duration-300 group-hover:rotate-45">
-                    <ArrowUpRight />
-                  </span>
-                </a>
+                    <a
+                      href="#contact"
+                      aria-label={`Book ${service.title}`}
+                      className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white transition-all duration-300 hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-black"
+                    >
+                      <span className="text-lg transition-transform duration-300 group-hover:rotate-45">
+                        <ArrowUpRight />
+                      </span>
+                    </a>
+                  </div>
+                </div>
+                <div className="h-auto w-full">
+                  <img
+                    src={service.banner}
+                    className="w-full h-full object-cover"
+                    alt={service.title}
+                  />
+                </div>
               </div>
 
               {/* Hover Accent */}
-              <div className="absolute bottom-0 left-0 h-[2px] w-0 bg-[var(--color-primary)] transition-all duration-500 group-hover:w-full" />
+              {/* <div className="absolute bottom-0 left-0 h-[2px] w-0 bg-[var(--color-primary)] transition-all duration-500 group-hover:w-full" /> */}
             </motion.article>
           ))}
         </motion.div>
@@ -231,13 +251,13 @@ export default function ServiceMenu() {
           transition={{ duration: 0.7, delay: 0.8 }}
           className="mt-12 flex flex-col items-start justify-between gap-5 border-t border-white/15 pt-7 sm:flex-row sm:items-center"
         >
-          <p className="text-xs text-white/55">
+          <p className="text-md text-white/55">
             Not sure what your car needs? We'll help you choose.
           </p>
 
           <a
             href="#contact"
-            className="inline-flex items-center gap-3 rounded-full bg-[var(--color-primary)] px-6 py-3.5 text-xs font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[var(--color-primary-hover)]"
+            className="inline-flex items-center gap-3 rounded-full bg-[var(--color-primary)] px-6 py-3.5 text-md font-bold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-[var(--color-primary-hover)]"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-black" />
             Find your service

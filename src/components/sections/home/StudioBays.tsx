@@ -189,7 +189,7 @@ export default function StudioBays() {
                   {bay.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full border border-white/20 px-3 py-1.5 text-[9px] font-bold tracking-[0.12em] text-white/85 transition-colors duration-300 group-hover:border-[var(--color-primary)]/60"
+                      className="rounded-full border border-white/20 px-3 py-1.5 text-[9px] font-bold tracking-[0.12em] text-white/85 transition-colors duration-300 "
                     >
                       {tag}
                     </span>
@@ -198,7 +198,7 @@ export default function StudioBays() {
               </div>
 
               {/* Hover Accent */}
-              <div className="pointer-events-none absolute bottom-0 left-0 h-[2px] w-0 bg-[var(--color-primary)] transition-all duration-500 group-hover:w-full" />
+              {/* <div className="pointer-events-none absolute bottom-0 left-0 h-[2px] w-0 bg-[var(--color-primary)] transition-all duration-500 group-hover:w-full" /> */}
             </motion.article>
           ))}
         </motion.div>
