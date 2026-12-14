@@ -18,8 +18,8 @@ const Homepage: React.FC = () => {
         <StudioStatement />
         <ServiceMarquee />
         <StudioBays />
-        <ServiceMenu />
         <PricingSection />
+        <ServiceMenu />
         <CrewSection />
         <ProductsSection />
         <BookingSection />

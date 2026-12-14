@@ -424,7 +424,7 @@ Message: ${form.message}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_190px] lg:gap-9">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-9">
           {/* Booking Form */}
           <form onSubmit={handleSubmit} noValidate>
             {/* STEP 01 */}

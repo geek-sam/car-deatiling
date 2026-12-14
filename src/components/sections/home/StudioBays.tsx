@@ -165,35 +165,37 @@ export default function StudioBays() {
                 <span className="h-2 w-2 rounded-full bg-[var(--color-primary)] shadow-[0_0_12px_var(--color-primary)] transition-transform duration-300 group-hover:scale-150" />
               </div>
 
-              {/* Ceramic Armor Graphic */}
-              {bay.number === "02" && (
-                <div className="mt-12">
-                  <span className="font-display block text-[clamp(4rem,7vw,6.5rem)] font-black uppercase leading-[0.8] tracking-[-0.04em] text-transparent [-webkit-text-stroke:1px_var(--color-primary)]">
-                    GLOSS
-                  </span>
-                </div>
-              )}
-
-              {/* Card Content */}
-              <div className={bay.number === "02" ? "mt-5" : "mt-12"}>
-                <h3 className="font-display text-[24px] font-bold uppercase leading-tight tracking-tight text-white md:text-[27px]">
-                  {bay.title}
-                </h3>
-
-                <p className="mt-3 max-w-[390px] text-[13px] leading-[1.85] text-white/70 md:text-[14px]">
-                  {bay.description}
-                </p>
-
-                {/* Service Tags */}
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {bay.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full border border-white/20 px-3 py-1.5 text-[9px] font-bold tracking-[0.12em] text-white/85 transition-colors duration-300 "
-                    >
-                      {tag}
+              <div>
+                {/* Ceramic Armor Graphic */}
+                {bay.number === "02" && (
+                  <div className="mt-12">
+                    <span className="font-display block text-[clamp(4rem,7vw,6.5rem)] font-black uppercase leading-[0.8] tracking-[-0.04em] text-transparent [-webkit-text-stroke:1px_var(--color-primary)]">
+                      GLOSS
                     </span>
-                  ))}
+                  </div>
+                )}
+
+                {/* Card Content */}
+                <div className={bay.number === "02" ? "mt-5" : "mt-12"}>
+                  <h3 className="font-display text-[24px] font-bold uppercase leading-tight tracking-tight text-white md:text-[27px]">
+                    {bay.title}
+                  </h3>
+
+                  <p className="mt-3 max-w-[390px] text-[13px] leading-[1.85] text-white/70 md:text-[14px]">
+                    {bay.description}
+                  </p>
+
+                  {/* Service Tags */}
+                  <div className="mt-5 flex flex-wrap gap-2">
+                    {bay.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full border border-white/20 px-3 py-1.5 text-[9px] font-bold tracking-[0.12em] text-white/85 transition-colors duration-300 "
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
 
