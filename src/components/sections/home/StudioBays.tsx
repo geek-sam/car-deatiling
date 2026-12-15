@@ -95,9 +95,9 @@ export default function StudioBays() {
       </div>
 
       {/* Background overlays */}
-      <div className="absolute inset-0 -z-10 bg-black/65" />
+      <div className="absolute inset-0 -z-10 bg-black/25 backdrop-blur-xl" />
 
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/35 via-transparent to-black/60" />
+      {/* <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/35 via-transparent to-black/60" /> */}
 
       {/* Content */}
       <div className="mx-auto max-w-[1080px]">
